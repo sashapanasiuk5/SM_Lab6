@@ -1,0 +1,219 @@
+---------STATISTICS---------
+ Statistics of Petri net places:
+Place P5: mean value = 0.0
+         max value = 1.0
+         min value = 1.0
+Place P6: mean value = 0.0
+         max value = 0.0
+         min value = 0.0
+Place P2: mean value = 0.0
+         max value = 0.0
+         min value = 0.0
+Place P8: mean value = 0.0
+         max value = 0.0
+         min value = 0.0
+Place P11: mean value = 0.0
+         max value = 1.0
+         min value = 1.0
+Place P10: mean value = 0.0
+         max value = 0.0
+         min value = 0.0
+Place P12: mean value = 0.0
+         max value = 0.0
+         min value = 0.0
+Place P9: mean value = 0.0
+         max value = 1.0
+         min value = 1.0
+Place P3: mean value = 0.0
+         max value = 1.0
+         min value = 1.0
+Place P4: mean value = 0.0
+         max value = 0.0
+         min value = 0.0
+Place P1: mean value = 0.0
+         max value = 1.0
+         min value = 1.0
+Place P7: mean value = 0.0
+         max value = 1.0
+         min value = 1.0
+
+ Statistics of Petri net transitions:
+Transition T1 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+Transition T9 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+Transition T10 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+Transition T2 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+Transition T11 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+Transition T3 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+Transition T8 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+Transition T4 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+Transition T6 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+Transition T7 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+Transition T5 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+
+ Statistics of Petri net places:
+Place P5: mean value = 0.0
+         max value = 1.0
+         min value = 1.0
+Place P6: mean value = 0.0
+         max value = 0.0
+         min value = 0.0
+Place P2: mean value = 0.0
+         max value = 0.0
+         min value = 0.0
+Place P9: mean value = 0.0
+         max value = 1.0
+         min value = 1.0
+Place P12: mean value = 0.0
+         max value = 0.0
+         min value = 0.0
+Place P8: mean value = 0.0
+         max value = 0.0
+         min value = 0.0
+Place P10: mean value = 0.0
+         max value = 0.0
+         min value = 0.0
+Place P4: mean value = 0.0
+         max value = 0.0
+         min value = 0.0
+Place P1: mean value = 0.0
+         max value = 1.0
+         min value = 1.0
+Place P3: mean value = 0.0
+         max value = 1.0
+         min value = 1.0
+Place P11: mean value = 0.0
+         max value = 1.0
+         min value = 1.0
+Place P7: mean value = 0.0
+         max value = 1.0
+         min value = 1.0
+
+ Statistics of Petri net transitions:
+Transition T7 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+Transition T2 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+Transition T3 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+Transition T9 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+Transition T10 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+Transition T6 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+Transition T5 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+Transition T4 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+Transition T8 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+Transition T1 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+Transition T11 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+
+ Statistics of Petri net places:
+Place P5: mean value = 0.6972999430687093
+         max value = 1.0
+         min value = 0.0
+Place P6: mean value = 0.0
+         max value = 1.0
+         min value = 0.0
+Place P2: mean value = 0.0
+         max value = 1.0
+         min value = 0.0
+Place P9: mean value = 0.9968043914913949
+         max value = 1.0
+         min value = 0.0
+Place P12: mean value = 498.08700495519224
+         max value = 999.0
+         min value = 0.0
+Place P8: mean value = 0.0
+         max value = 1.0
+         min value = 0.0
+Place P10: mean value = 0.0
+         max value = 0.0
+         min value = 0.0
+Place P4: mean value = 0.0
+         max value = 1.0
+         min value = 0.0
+Place P1: mean value = 0.0
+         max value = 1.0
+         min value = 0.0
+Place P3: mean value = 0.3731965823631788
+         max value = 1.0
+         min value = 0.0
+Place P11: mean value = 1.0
+         max value = 1.0
+         min value = 1.0
+Place P7: mean value = 0.9467040382694699
+         max value = 1.0
+         min value = 0.0
+
+ Statistics of Petri net transitions:
+Transition T7 has mean value 0.004000000000000002
+         max value = 1.0
+         min value = 0.0
+Transition T2 has mean value 0.6268034176368217
+         max value = 1.0
+         min value = 0.0
+Transition T3 has mean value 0.3629999999999999
+         max value = 1.0
+         min value = 0.0
+Transition T9 has mean value 0.0031956085086054047
+         max value = 1.0
+         min value = 0.0
+Transition T10 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+Transition T6 has mean value 0.05329596173052937
+         max value = 1.0
+         min value = 0.0
+Transition T5 has mean value 0.060000000000000095
+         max value = 1.0
+         min value = 0.0
+Transition T4 has mean value 0.30270005693129015
+         max value = 1.0
+         min value = 0.0
+Transition T8 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
+Transition T1 has mean value 1.0
+         max value = 1.0
+         min value = 0.0
+Transition T11 has mean value 0.0
+         max value = 0.0
+         min value = 0.0
